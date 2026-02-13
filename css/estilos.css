@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=LucidaSans:wght@400;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+    background-color: rgb(246, 170, 246);
+
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+header {
+    background-image: url("../img/imgrelax.jpg");
+    background-size: cover;
+    height: 750px;
+    width: 100%;
+    background-position: center;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+
+.header-logo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    overflow: hidden;
+    animation: Entrardesdedere 8s ease;
+
+}
+
+/*Animacion del logo*/
+
+@keyframes Entrardesdedere {
+
+    from {
+
+        transform: translateX(-200%);
+
+    }
+
+    to {
+
+        transform: translateX(0);
+    }
+
+}
+
+
+/*menu de navegacion*/
+
+nav a {
+
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+
+h1 {
+    color: #000000;
+    text-align: center;
+    font-style: normal;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-size: 1.5rem;
+
+}
+
+
+main {
+    margin-top: 3rem;
+}
+
+
+main h2 {
+
+    color: #000000;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-size: 2.5rem;
+
+}
+
+main p {
+
+    color: rgb(12, 12, 117);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    text-align: center;
+}
+
+
+/*menu de masajes*/
+
+.contenedor {
+
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    gap: 5rem;
+    width: 80%;
+
+}
+
+.imagen {
+    width: 350px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.8s ease;
+
+}
+
+img:hover {
+
+    transform: scale(1.1);
+    filter: grayscale(1);
+    transition: all 0.6s ease;
+
+}
+
+.textos {
+
+    align-self: center;
+    font-size: 1rem;
+
+}
+
+.color {
+
+    color: #981e4d;
+}
+
+
+
+p {
+    color: #000000;
+    font-style: normal;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-size: 1rem;
+    text-indent: 10px;
+
+}
+
+
+h3 {
+    color: #981e4d;
+    text-align: center;
+    font-style: normal;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-size: 1.5rem;
+}
+
+
+footer p {
+
+    color: #000000;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+
+footer {
+
+    background-color: rgb(211, 46, 211);
+    padding: 2rem;
+    margin-top: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    color: #000000;
+}
+
+
+/* Adaptada para celular */
+@media (max-width: 600px) {
+
+
+    .nav a {
+        flex-direction: column;
+        height: 120px;
+        justify-content: space-evenly;
+
+    }
+
+    .header-logo {
+        font size: 36px;
+        margin-top: 50px;
+
+    }
+
+
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .container {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Para tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+
+    .container {
+        padding: 20px;
+        font-size: 16px;
+    }
+}
